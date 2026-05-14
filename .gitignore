@@ -1,0 +1,48 @@
+# ───────────────
+# IDE & Editor
+# ────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# ────────────────
+# OS & Temp Files
+# ────────────────
+.DS_Store
+Thumbs.db
+*.log
+tmp/
+
+# ────────────────
+# Packaging & Distribution
+# ────────────────
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ────────────────
+# Testing & Coverage
+# ────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# ────────────────
+# Secrets & Config
+# ────────────────
+.env
+.env.*
+config.local.yaml
+
+# ────────────────
+# Data (Uncomment if you switch to large datasets)
+# ────────────────
+# data/*.csv
+# data/*.parquet
+# data/*.db
